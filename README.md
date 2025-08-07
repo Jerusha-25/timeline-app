@@ -1,4 +1,3 @@
-# timeline-app
 # TimelineApp
 
 ##  Stage 1 – Static Skeleton Structure
