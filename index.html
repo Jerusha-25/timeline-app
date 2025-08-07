@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Timeline App</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      background-color: #222;
+      color: #fff;
+    }
+
+    header .logo {
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    #theme-toggle {
+      background-color: #444;
+      color: #fff;
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    nav#filters {
+      padding: 1rem 2rem;
+      background-color: #eee;
+      font-style: italic;
+    }
+
+    #timeline {
+      padding: 2rem;
+    }
+
+    article.event {
+      background-color: #fff;
+      padding: 1.5rem;
+      border-left: 5px solid #0077cc;
+      border-radius: 5px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+      margin-bottom: 1.5rem;
+    }
+
+    article.event h3 {
+      margin-top: 0;
+      color: #0077cc;
+    }
+
+    #modal {
+      /* Empty for now */
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">🕒 TimelineApp</div>
+    <button id="theme-toggle">Toggle Theme</button>
+  </header>
+
+  <main>
+
+    <nav id="filters">
+      <!-- Filter controls will go here -->
+    </nav>
+
+    <section id="timeline">
+      <!-- Event markers will go here -->
+      <article class="event">
+        <h3>🚀 Sample Event</h3>
+        <p><strong>Date:</strong> August 7, 2025</p>
+        <p>This is where an event marker would appear in the timeline.</p>
+      </article>
+    </section>
+
+    <div id="modal"></div>
+
+  </main>
+
+</body>
+</html>
